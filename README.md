@@ -1,6 +1,6 @@
 # Paulo Eduardo Salinas Gonçalves
 
-**`Full Stack Developer`**
+**`Back-end & Front-end learner`**
 
 My name is Paulo, I’m 23 years old and currently studying Systems Analysis and Development at UNILAGO. I’ve been connected to technology since childhood through gaming, the internet and family members who work in the field. Currently focused on building practical projects and improving my web development skills.
 

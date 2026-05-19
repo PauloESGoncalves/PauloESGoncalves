@@ -6,7 +6,7 @@ My name is Paulo, I’m 23 years old and currently studying Systems Analysis and
 
 ---
 
-###  ⌨️Languages ​​and Technologies
+###  Languages ​​and Technologies
 
 <img 
     align="left" 
